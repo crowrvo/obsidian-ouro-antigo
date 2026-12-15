@@ -602,11 +602,11 @@ body.is-phone {
 .is-phone .callout { padding: 14px 16px; }
 .is-phone .callout-title { gap: 10px; padding-bottom: 2px; }
 .is-phone .markdown-rendered,
-.is-phone .cm-s-obsidian { overflow-wrap: anywhere; }
+.is-phone .cm-s-obsidian { overflow-wrap: break-word; }
 .is-phone .markdown-rendered a,
 .is-phone .markdown-rendered code,
 .is-phone .cm-s-obsidian .cm-url,
-.is-phone .cm-s-obsidian .cm-inline-code { overflow-wrap: anywhere; word-break: break-word; }
+.is-phone .cm-s-obsidian .cm-inline-code { overflow-wrap: break-word; }
 .is-phone .markdown-rendered pre code { overflow-wrap: normal; word-break: normal; }
 
 /* phone: controls (40px, 16px font avoids iOS zoom) */
